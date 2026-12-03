@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Menu</title>
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <style>
+        .menu {
+            display: flex;
+            gap: 20px;
+            background-color: black;
+            padding: 15px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .item {
+            flex: 1 1 200px;
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="menu">
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+</nav>
+
+<h1>Food Menu</h1>
+
+<div class="items">
+    <div class="item">Pizza</div>
+    <div class="item">Burger</div>
+    <div class="item">Pasta</div>
+</div>
+
+</body>
+</html>
